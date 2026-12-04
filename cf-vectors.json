@@ -3,598 +3,731 @@
  "node": "v22 (WHATWG URL via ada)",
  "vectors": [
   {
-   "message": "https://\u2061findsatoshi.work/",
-   "message_escaped": "https://\\u2061findsatoshi.work/",
-   "codepoint": "U+2061",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://findsatoshi.work\u2061/",
-   "message_escaped": "https://findsatoshi.work\\u2061/",
-   "codepoint": "U+2061",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://sub\u2061.findsatoshi.work/",
-   "message_escaped": "https://sub\\u2061.findsatoshi.work/",
-   "codepoint": "U+2061",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://\u2062findsatoshi.work/",
-   "message_escaped": "https://\\u2062findsatoshi.work/",
-   "codepoint": "U+2062",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://findsatoshi.work\u2062/",
-   "message_escaped": "https://findsatoshi.work\\u2062/",
-   "codepoint": "U+2062",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://sub\u2062.findsatoshi.work/",
-   "message_escaped": "https://sub\\u2062.findsatoshi.work/",
-   "codepoint": "U+2062",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://\u2063findsatoshi.work/",
-   "message_escaped": "https://\\u2063findsatoshi.work/",
-   "codepoint": "U+2063",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://findsatoshi.work\u2063/",
-   "message_escaped": "https://findsatoshi.work\\u2063/",
-   "codepoint": "U+2063",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://sub\u2063.findsatoshi.work/",
-   "message_escaped": "https://sub\\u2063.findsatoshi.work/",
-   "codepoint": "U+2063",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://\u206afindsatoshi.work/",
-   "message_escaped": "https://\\u206afindsatoshi.work/",
-   "codepoint": "U+206A",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://findsatoshi.work\u206a/",
-   "message_escaped": "https://findsatoshi.work\\u206a/",
-   "codepoint": "U+206A",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://sub\u206a.findsatoshi.work/",
-   "message_escaped": "https://sub\\u206a.findsatoshi.work/",
-   "codepoint": "U+206A",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://\u206bfindsatoshi.work/",
-   "message_escaped": "https://\\u206bfindsatoshi.work/",
-   "codepoint": "U+206B",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://findsatoshi.work\u206b/",
-   "message_escaped": "https://findsatoshi.work\\u206b/",
-   "codepoint": "U+206B",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://sub\u206b.findsatoshi.work/",
-   "message_escaped": "https://sub\\u206b.findsatoshi.work/",
-   "codepoint": "U+206B",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://\u206cfindsatoshi.work/",
-   "message_escaped": "https://\\u206cfindsatoshi.work/",
-   "codepoint": "U+206C",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://findsatoshi.work\u206c/",
-   "message_escaped": "https://findsatoshi.work\\u206c/",
-   "codepoint": "U+206C",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://sub\u206c.findsatoshi.work/",
-   "message_escaped": "https://sub\\u206c.findsatoshi.work/",
-   "codepoint": "U+206C",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://\u206dfindsatoshi.work/",
-   "message_escaped": "https://\\u206dfindsatoshi.work/",
-   "codepoint": "U+206D",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://findsatoshi.work\u206d/",
-   "message_escaped": "https://findsatoshi.work\\u206d/",
-   "codepoint": "U+206D",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://sub\u206d.findsatoshi.work/",
-   "message_escaped": "https://sub\\u206d.findsatoshi.work/",
-   "codepoint": "U+206D",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://\u206efindsatoshi.work/",
-   "message_escaped": "https://\\u206efindsatoshi.work/",
-   "codepoint": "U+206E",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://findsatoshi.work\u206e/",
-   "message_escaped": "https://findsatoshi.work\\u206e/",
-   "codepoint": "U+206E",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://sub\u206e.findsatoshi.work/",
-   "message_escaped": "https://sub\\u206e.findsatoshi.work/",
-   "codepoint": "U+206E",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://\u206ffindsatoshi.work/",
-   "message_escaped": "https://\\u206ffindsatoshi.work/",
-   "codepoint": "U+206F",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://findsatoshi.work\u206f/",
-   "message_escaped": "https://findsatoshi.work\\u206f/",
-   "codepoint": "U+206F",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://sub\u206f.findsatoshi.work/",
-   "message_escaped": "https://sub\\u206f.findsatoshi.work/",
-   "codepoint": "U+206F",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
    "message": "https://\ufff9findsatoshi.work/",
    "message_escaped": "https://\\ufff9findsatoshi.work/",
    "codepoint": "U+FFF9",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://findsatoshi.work\ufff9/",
    "message_escaped": "https://findsatoshi.work\\ufff9/",
    "codepoint": "U+FFF9",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://sub\ufff9.findsatoshi.work/",
    "message_escaped": "https://sub\\ufff9.findsatoshi.work/",
    "codepoint": "U+FFF9",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://\ufffafindsatoshi.work/",
    "message_escaped": "https://\\ufffafindsatoshi.work/",
    "codepoint": "U+FFFA",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://findsatoshi.work\ufffa/",
    "message_escaped": "https://findsatoshi.work\\ufffa/",
    "codepoint": "U+FFFA",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://sub\ufffa.findsatoshi.work/",
    "message_escaped": "https://sub\\ufffa.findsatoshi.work/",
    "codepoint": "U+FFFA",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://\ufffbfindsatoshi.work/",
    "message_escaped": "https://\\ufffbfindsatoshi.work/",
    "codepoint": "U+FFFB",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://findsatoshi.work\ufffb/",
    "message_escaped": "https://findsatoshi.work\\ufffb/",
    "codepoint": "U+FFFB",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://sub\ufffb.findsatoshi.work/",
    "message_escaped": "https://sub\\ufffb.findsatoshi.work/",
    "codepoint": "U+FFFB",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://\ud804\udcbdfindsatoshi.work/",
    "message_escaped": "https://\\U000110bdfindsatoshi.work/",
    "codepoint": "U+110BD",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://findsatoshi.work\ud804\udcbd/",
    "message_escaped": "https://findsatoshi.work\\U000110bd/",
    "codepoint": "U+110BD",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://sub\ud804\udcbd.findsatoshi.work/",
    "message_escaped": "https://sub\\U000110bd.findsatoshi.work/",
    "codepoint": "U+110BD",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://\ud834\udd73findsatoshi.work/",
-   "message_escaped": "https://\\U0001d173findsatoshi.work/",
-   "codepoint": "U+1D173",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://findsatoshi.work\ud834\udd73/",
-   "message_escaped": "https://findsatoshi.work\\U0001d173/",
-   "codepoint": "U+1D173",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://sub\ud834\udd73.findsatoshi.work/",
-   "message_escaped": "https://sub\\U0001d173.findsatoshi.work/",
-   "codepoint": "U+1D173",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://\ud834\udd7afindsatoshi.work/",
-   "message_escaped": "https://\\U0001d17afindsatoshi.work/",
-   "codepoint": "U+1D17A",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://findsatoshi.work\ud834\udd7a/",
-   "message_escaped": "https://findsatoshi.work\\U0001d17a/",
-   "codepoint": "U+1D17A",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
-  },
-  {
-   "message": "https://sub\ud834\udd7a.findsatoshi.work/",
-   "message_escaped": "https://sub\\U0001d17a.findsatoshi.work/",
-   "codepoint": "U+1D17A",
-   "whatwg_new_URL": "ERR_INVALID_URL",
-   "expected": false,
-   "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://\udb40\udc01findsatoshi.work/",
    "message_escaped": "https://\\U000e0001findsatoshi.work/",
    "codepoint": "U+E0001",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://findsatoshi.work\udb40\udc01/",
    "message_escaped": "https://findsatoshi.work\\U000e0001/",
    "codepoint": "U+E0001",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://sub\udb40\udc01.findsatoshi.work/",
    "message_escaped": "https://sub\\U000e0001.findsatoshi.work/",
    "codepoint": "U+E0001",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://\udb40\udc41findsatoshi.work/",
    "message_escaped": "https://\\U000e0041findsatoshi.work/",
    "codepoint": "U+E0041",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://findsatoshi.work\udb40\udc41/",
    "message_escaped": "https://findsatoshi.work\\U000e0041/",
    "codepoint": "U+E0041",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://sub\udb40\udc41.findsatoshi.work/",
    "message_escaped": "https://sub\\U000e0041.findsatoshi.work/",
    "codepoint": "U+E0041",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://\ud80d\udc30findsatoshi.work/",
    "message_escaped": "https://\\U00013430findsatoshi.work/",
    "codepoint": "U+13430",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://findsatoshi.work\ud80d\udc30/",
    "message_escaped": "https://findsatoshi.work\\U00013430/",
    "codepoint": "U+13430",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://sub\ud80d\udc30.findsatoshi.work/",
    "message_escaped": "https://sub\\U00013430.findsatoshi.work/",
    "codepoint": "U+13430",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://\u0600findsatoshi.work/",
    "message_escaped": "https://\\u0600findsatoshi.work/",
    "codepoint": "U+0600",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://findsatoshi.work\u0600/",
    "message_escaped": "https://findsatoshi.work\\u0600/",
    "codepoint": "U+0600",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://sub\u0600.findsatoshi.work/",
    "message_escaped": "https://sub\\u0600.findsatoshi.work/",
    "codepoint": "U+0600",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://\u06ddfindsatoshi.work/",
    "message_escaped": "https://\\u06ddfindsatoshi.work/",
    "codepoint": "U+06DD",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://findsatoshi.work\u06dd/",
    "message_escaped": "https://findsatoshi.work\\u06dd/",
    "codepoint": "U+06DD",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://sub\u06dd.findsatoshi.work/",
    "message_escaped": "https://sub\\u06dd.findsatoshi.work/",
    "codepoint": "U+06DD",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://\u070ffindsatoshi.work/",
    "message_escaped": "https://\\u070ffindsatoshi.work/",
    "codepoint": "U+070F",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://findsatoshi.work\u070f/",
    "message_escaped": "https://findsatoshi.work\\u070f/",
    "codepoint": "U+070F",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://sub\u070f.findsatoshi.work/",
    "message_escaped": "https://sub\\u070f.findsatoshi.work/",
    "codepoint": "U+070F",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://\u08e2findsatoshi.work/",
    "message_escaped": "https://\\u08e2findsatoshi.work/",
    "codepoint": "U+08E2",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://findsatoshi.work\u08e2/",
    "message_escaped": "https://findsatoshi.work\\u08e2/",
    "codepoint": "U+08E2",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
   },
   {
    "message": "https://sub\u08e2.findsatoshi.work/",
    "message_escaped": "https://sub\\u08e2.findsatoshi.work/",
    "codepoint": "U+08E2",
-   "whatwg_new_URL": "ERR_INVALID_URL",
    "expected": false,
    "post_names_findsatoshi": true,
-   "get_names_findsatoshi": true
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ERR_INVALID_URL",
+   "bug_in_both": true
+  },
+  {
+   "message": "https://\u2061findsatoshi.work/",
+   "message_escaped": "https://\\u2061findsatoshi.work/",
+   "codepoint": "U+2061",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://findsatoshi.work\u2061/",
+   "message_escaped": "https://findsatoshi.work\\u2061/",
+   "codepoint": "U+2061",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://sub\u2061.findsatoshi.work/",
+   "message_escaped": "https://sub\\u2061.findsatoshi.work/",
+   "codepoint": "U+2061",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://\u2062findsatoshi.work/",
+   "message_escaped": "https://\\u2062findsatoshi.work/",
+   "codepoint": "U+2062",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://findsatoshi.work\u2062/",
+   "message_escaped": "https://findsatoshi.work\\u2062/",
+   "codepoint": "U+2062",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://sub\u2062.findsatoshi.work/",
+   "message_escaped": "https://sub\\u2062.findsatoshi.work/",
+   "codepoint": "U+2062",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://\u2063findsatoshi.work/",
+   "message_escaped": "https://\\u2063findsatoshi.work/",
+   "codepoint": "U+2063",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://findsatoshi.work\u2063/",
+   "message_escaped": "https://findsatoshi.work\\u2063/",
+   "codepoint": "U+2063",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://sub\u2063.findsatoshi.work/",
+   "message_escaped": "https://sub\\u2063.findsatoshi.work/",
+   "codepoint": "U+2063",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://\u206afindsatoshi.work/",
+   "message_escaped": "https://\\u206afindsatoshi.work/",
+   "codepoint": "U+206A",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://findsatoshi.work\u206a/",
+   "message_escaped": "https://findsatoshi.work\\u206a/",
+   "codepoint": "U+206A",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://sub\u206a.findsatoshi.work/",
+   "message_escaped": "https://sub\\u206a.findsatoshi.work/",
+   "codepoint": "U+206A",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://\u206bfindsatoshi.work/",
+   "message_escaped": "https://\\u206bfindsatoshi.work/",
+   "codepoint": "U+206B",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://findsatoshi.work\u206b/",
+   "message_escaped": "https://findsatoshi.work\\u206b/",
+   "codepoint": "U+206B",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://sub\u206b.findsatoshi.work/",
+   "message_escaped": "https://sub\\u206b.findsatoshi.work/",
+   "codepoint": "U+206B",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://\u206cfindsatoshi.work/",
+   "message_escaped": "https://\\u206cfindsatoshi.work/",
+   "codepoint": "U+206C",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://findsatoshi.work\u206c/",
+   "message_escaped": "https://findsatoshi.work\\u206c/",
+   "codepoint": "U+206C",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://sub\u206c.findsatoshi.work/",
+   "message_escaped": "https://sub\\u206c.findsatoshi.work/",
+   "codepoint": "U+206C",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://\u206dfindsatoshi.work/",
+   "message_escaped": "https://\\u206dfindsatoshi.work/",
+   "codepoint": "U+206D",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://findsatoshi.work\u206d/",
+   "message_escaped": "https://findsatoshi.work\\u206d/",
+   "codepoint": "U+206D",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://sub\u206d.findsatoshi.work/",
+   "message_escaped": "https://sub\\u206d.findsatoshi.work/",
+   "codepoint": "U+206D",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://\u206efindsatoshi.work/",
+   "message_escaped": "https://\\u206efindsatoshi.work/",
+   "codepoint": "U+206E",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://findsatoshi.work\u206e/",
+   "message_escaped": "https://findsatoshi.work\\u206e/",
+   "codepoint": "U+206E",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://sub\u206e.findsatoshi.work/",
+   "message_escaped": "https://sub\\u206e.findsatoshi.work/",
+   "codepoint": "U+206E",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://\u206ffindsatoshi.work/",
+   "message_escaped": "https://\\u206ffindsatoshi.work/",
+   "codepoint": "U+206F",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://findsatoshi.work\u206f/",
+   "message_escaped": "https://findsatoshi.work\\u206f/",
+   "codepoint": "U+206F",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://sub\u206f.findsatoshi.work/",
+   "message_escaped": "https://sub\\u206f.findsatoshi.work/",
+   "codepoint": "U+206F",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://\ud834\udd73findsatoshi.work/",
+   "message_escaped": "https://\\U0001d173findsatoshi.work/",
+   "codepoint": "U+1D173",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://findsatoshi.work\ud834\udd73/",
+   "message_escaped": "https://findsatoshi.work\\U0001d173/",
+   "codepoint": "U+1D173",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://sub\ud834\udd73.findsatoshi.work/",
+   "message_escaped": "https://sub\\U0001d173.findsatoshi.work/",
+   "codepoint": "U+1D173",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://\ud834\udd7afindsatoshi.work/",
+   "message_escaped": "https://\\U0001d17afindsatoshi.work/",
+   "codepoint": "U+1D17A",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://findsatoshi.work\ud834\udd7a/",
+   "message_escaped": "https://findsatoshi.work\\U0001d17a/",
+   "codepoint": "U+1D17A",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
+  },
+  {
+   "message": "https://sub\ud834\udd7a.findsatoshi.work/",
+   "message_escaped": "https://sub\\U0001d17a.findsatoshi.work/",
+   "codepoint": "U+1D17A",
+   "expected": false,
+   "post_names_findsatoshi": true,
+   "get_names_findsatoshi": true,
+   "node22_ada2.9.2": "ERR_INVALID_URL",
+   "node24_ada4.0.0": "ok (host keeps findsatoshi.work)",
+   "bug_in_both": false
   }
- ]
+ ],
+ "note": "Rows with bug_in_both=true: new URL() throws in Node v22.23.5 (ada 2.9.2) and Node v24.22.3 (ada 4.0.0), verifier says true. The other 33 rows are valid URLs in ada 4.0.0 (those code points are IDNA-ignored there), so the verifier is right for them."
 }
